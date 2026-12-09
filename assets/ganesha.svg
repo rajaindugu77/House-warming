@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 240" role="img" aria-label="Lord Ganesha">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3a47a"/><stop offset=".55" stop-color="#c47a4e"/><stop offset="1" stop-color="#94512d"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ebb592"/><stop offset="1" stop-color="#a8613a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#f6dcc0" stop-opacity=".9"/><stop offset=".7" stop-color="#e9c3a0" stop-opacity=".25"/><stop offset="1" stop-color="#e9c3a0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="110" cy="112" r="104" fill="url(#halo)"/>
+  <circle cx="110" cy="112" r="92" fill="none" stroke="#b5643c" stroke-width="1" stroke-dasharray="2 5" opacity=".8"/>
+  <g stroke="#5e2f17" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- ears -->
+    <path d="M78,78 C50,62 24,72 22,100 C20,124 30,140 44,150 C54,157 66,152 74,142 C70,128 70,112 74,98Z" fill="url(#g2)"/>
+    <path d="M142,78 C170,62 196,72 198,100 C200,124 190,140 176,150 C166,157 154,152 146,142 C150,128 150,112 146,98Z" fill="url(#g2)"/>
+    <path d="M70,90 C48,84 36,96 36,110 C36,124 46,136 60,140" fill="none" stroke-width="1.4" opacity=".7"/>
+    <path d="M150,90 C172,84 184,96 184,110 C184,124 174,136 160,140" fill="none" stroke-width="1.4" opacity=".7"/>
+    <!-- crown -->
+    <path d="M80,66 C80,48 92,36 110,18 C128,36 140,48 140,66Z" fill="url(#g)"/>
+    <path d="M110,6 C114,12 114,16 110,20 C106,16 106,12 110,6Z" fill="#c0262d"/>
+    <path d="M86,54 H134 M82,62 H138" fill="none" stroke-width="1.4"/>
+    <circle cx="110" cy="42" r="4.5" fill="#c0262d"/>
+    <path d="M76,66 H144 V74 H76Z" fill="#94512d"/>
+    <!-- trunk outline -->
+    <g fill="none" stroke="#5e2f17" stroke-linecap="round">
+      <path d="M110,128 C109,150 104,166 96,178" stroke-width="27"/>
+      <path d="M96,178 C88,190 78,196 76,208" stroke-width="20"/>
+      <path d="M76,208 C75,218 84,222 90,215" stroke-width="13"/>
+    </g>
+    <!-- face -->
+    <path d="M76,74 H144 C150,96 148,120 136,134 C128,142 120,146 116,150 L104,150 C100,146 92,142 84,134 C72,120 70,96 76,74Z" fill="url(#g)"/>
+    <g fill="none" stroke="#b8714a" stroke-linecap="round">
+      <path d="M110,128 C109,150 104,166 96,178" stroke-width="23"/>
+      <path d="M96,178 C88,190 78,196 76,208" stroke-width="16"/>
+      <path d="M76,208 C75,218 84,222 90,215" stroke-width="9"/>
+    </g>
+    <path d="M100,152 C104,154 112,154 117,151 M96,164 C100,166 106,166 110,163 M90,177 C94,179 99,179 102,176 M82,190 C85,192 90,192 92,189" fill="none" stroke-width="1.2" opacity=".7"/>
+    <!-- tusk -->
+    <path d="M128,138 C138,146 146,150 150,148 C146,142 138,136 130,132Z" fill="#fff6e0"/>
+    <!-- eyes -->
+    <path d="M86,102 C91,97 99,97 103,102 C99,106 91,106 86,102Z" fill="#fff6e0"/>
+    <path d="M117,102 C121,97 129,97 134,102 C129,106 121,106 117,102Z" fill="#fff6e0"/>
+  </g>
+  <circle cx="95" cy="102" r="2.6" fill="#3b2a20"/><circle cx="125" cy="102" r="2.6" fill="#3b2a20"/>
+  <!-- tilak -->
+  <path d="M104,80 V92 M116,80 V92" stroke="#fff6e0" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M110,78 V94" stroke="#c0262d" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="110" cy="116" r="3" fill="#c0262d"/>
+  <!-- modak -->
+  <path d="M112,222 C112,210 120,202 126,198 C132,202 140,210 140,222Z" fill="url(#g2)" stroke="#5e2f17" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M120,222 C120,212 124,206 126,202 C128,206 132,212 132,222" fill="none" stroke="#5e2f17" stroke-width="1.1"/>
+</svg>
